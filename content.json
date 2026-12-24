@@ -8,7 +8,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Murie-Creek-Bridge.jpg"
+    "projectimage": "Murie-Creek-Bridge.jpg"
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Special-activation-precinct.jpg"
+    "projectimage": "Special-activation-precinct.jpg"
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Belubula-way-bridge.jpg"
+    "projectimage": "Belubula-way-bridge.jpg"
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Live-substation-extension-and-SVC-building-Tamworth-NSW.jpg"
+    "projectimage": "Live-substation-extension-and-SVC-building-Tamworth-NSW.jpg"
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Bango-wind-farm-queensland.jpg"
+    "projectimage": "Bango-wind-farm-queensland.jpg"
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Sports-and-recreation-field-apron-slab-Condobolin.jpg"
+    "projectimage": "Sports-and-recreation-field-apron-slab-Condobolin.jpg"
   },
   {
     "id": 7,
@@ -74,6 +74,6 @@
     "duties1": "Onsite supervision",
     "duties2": "Project management & coordination",
     "tag": "CIVIL",
-    "projectimage": "/Murie-Creek-Bridge.jpg"
+    "projectimage": "Murie-Creek-Bridge.jpg"
   }
 ]
