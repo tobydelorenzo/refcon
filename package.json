@@ -19,64 +19,21 @@
     "@fontsource/barlow": "^5.0.2",
     "emotion-theming": "^11.0.0",
     "framer-motion": "^10.12.18",
-    "npm-check-updates": "^16.10.12",
     "prop-types": "^15.8.1",
     "react": "^18.2.0",
     "react-anchor-link-smooth-scroll": "^1.0.12",
     "react-dom": "^18.2.0",
-    "react-plx": "^2.1.2",
-    "react-router-dom": "^6.12.0",
-    "vite-plugin-eslint": "^1.8.1"
-  },
-  "overrides": {
-    "@remix-run/router": "1.23.2",
-    "tar": "6.2.2",
-    "@eslint/eslintrc": {
-      "minimatch": "3.1.4"
-    },
-    "@humanwhocodes/config-array": {
-      "minimatch": "3.1.4"
-    },
-    "eslint": {
-      "minimatch": "3.1.4"
-    },
-    "eslint-plugin-react": {
-      "minimatch": "3.1.4"
-    },
-    "glob": {
-      "minimatch": "3.1.4"
-    },
-    "@tufjs/models": {
-      "minimatch": "9.0.7"
-    },
-    "ignore-walk": {
-      "minimatch": "9.0.7"
-    },
-    "glob@10": {
-      "minimatch": "9.0.7"
-    },
-    "glob@8": {
-      "minimatch": "5.1.8"
-    },
-    "npm-check-updates": {
-      "minimatch": "9.0.7"
-    },
-    "read-package-json": {
-      "minimatch": "9.0.7"
-    },
-    "make-fetch-happen": {
-      "minimatch": "5.1.8"
-    }
+    "react-plx": "^2.1.2"
   },
   "devDependencies": {
     "@types/react": "^18.2.9",
     "@types/react-dom": "^18.2.4",
-    "@vitejs/plugin-react": "^4.0.0",
+    "@vitejs/plugin-react": "^5.1.0",
     "eslint": "^8.42.0",
     "eslint-plugin-react": "^7.32.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.1",
-    "gh-pages": "^5.0.0",
-    "vite": "^4.3.9"
+    "gh-pages": "^6.3.0",
+    "vite": "^7.3.0"
   }
 }
