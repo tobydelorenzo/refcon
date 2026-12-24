@@ -130,7 +130,7 @@ SiteHeader.defaultProps = {
   titleLineTwo: "from the ground up.",
   subtitle:
     "REF Construction offers top-quality services in the civil, industrial, and residential sectors, ensuring that all projects are done with professionalism and expertise. We build lasting relationships by providing exceptional customer service and ensuring that all projects are completed on time and within budget.",
-  image: "/hero.jpg",
-  logo: "/white_v_logo.svg",
-  logoMob: "/REFlogo.svg",
+  image: `${import.meta.env.BASE_URL}hero.png`,
+  logo: `${import.meta.env.BASE_URL}white_v_logo.svg`,
+  logoMob: `${import.meta.env.BASE_URL}REFlogo.svg`,
 };

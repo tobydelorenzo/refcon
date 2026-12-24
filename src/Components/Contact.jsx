@@ -146,5 +146,5 @@ Contact.propTypes = {
 };
 
 Contact.defaultProps = {
-  footerIcon: "/refcon.svg" 
+  footerIcon: `${import.meta.env.BASE_URL}refcon.svg`
 }

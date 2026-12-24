@@ -18,7 +18,7 @@ function Carousel() {
   const [data, setData] = useState([]);
 
   useEffect(() => {
-    fetch("https://refconstruction.com.au/content.json")
+    fetch(`${import.meta.env.BASE_URL}content.json`)
       .then((res) => res.json())
       .then((res) => setData(res));
   }, []);
@@ -143,7 +143,7 @@ function Carousel() {
                 </Box>
               </Flex>
               <Flex>
-                <Image src={post.projectimage}
+                <Image src={import.meta.env.BASE_URL + post.projectimage}
                   borderRadius={10}
                   width={"100%"}
                 ></Image>

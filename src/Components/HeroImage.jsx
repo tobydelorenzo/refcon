@@ -25,7 +25,7 @@ const styles = {
         color: 'white', 
         position: 'relative',
         objectFit: 'fil',
-        backgroundImage: 'url("/hero.png")',
+        backgroundImage: `url("${import.meta.env.BASE_URL}hero.png")`,
         backgroundPosition: '50%',
         backgroundRepeat:'no-repeat',
         backgroundSize: '100%',
